@@ -1,0 +1,6 @@
+
+> build
+> tsc -p tsconfig.json
+
+src/db/pool.ts(25,27): error TS2344: Type 'T' does not satisfy the constraint 'QueryResultRow'.
+src/db/pool.ts(26,27): error TS2344: Type 'T' does not satisfy the constraint 'QueryResultRow'.

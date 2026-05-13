@@ -1,0 +1,172 @@
+
+> build
+> tsc -p tsconfig.json
+
+src/controllers/eventController.ts(34,63): error TS1005: ')' expected.
+src/controllers/eventController.ts(34,70): error TS1005: ',' expected.
+src/controllers/eventController.ts(34,71): error TS1005: ',' expected.
+src/controllers/eventController.ts(35,12): error TS1005: ':' expected.
+src/controllers/eventController.ts(35,27): error TS1005: ',' expected.
+src/controllers/eventController.ts(36,4): error TS1005: ',' expected.
+src/controllers/eventController.ts(36,5): error TS1134: Variable declaration expected.
+src/controllers/eventController.ts(38,23): error TS1005: ',' expected.
+src/controllers/eventController.ts(43,9): error TS1005: ';' expected.
+src/controllers/eventController.ts(44,73): error TS1005: ')' expected.
+src/controllers/eventController.ts(44,85): error TS1005: ',' expected.
+src/controllers/eventController.ts(44,90): error TS1005: ',' expected.
+src/controllers/eventController.ts(46,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(46,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(46,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(49,73): error TS1005: ')' expected.
+src/controllers/eventController.ts(49,80): error TS1005: ',' expected.
+src/controllers/eventController.ts(51,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(51,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(51,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(54,74): error TS1005: ')' expected.
+src/controllers/eventController.ts(54,81): error TS1005: ',' expected.
+src/controllers/eventController.ts(56,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(56,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(56,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(59,62): error TS1005: ')' expected.
+src/controllers/eventController.ts(59,69): error TS1005: ',' expected.
+src/controllers/eventController.ts(61,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(61,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(61,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(68,9): error TS1005: ';' expected.
+src/controllers/eventController.ts(72,33): error TS1005: ')' expected.
+src/controllers/eventController.ts(72,39): error TS1005: ',' expected.
+src/controllers/eventController.ts(73,31): error TS1005: ')' expected.
+src/controllers/eventController.ts(73,37): error TS1005: ',' expected.
+src/controllers/eventController.ts(74,5): error TS1109: Expression expected.
+src/controllers/eventController.ts(74,6): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(76,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(76,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(76,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(82,33): error TS1005: ')' expected.
+src/controllers/eventController.ts(82,39): error TS1005: ',' expected.
+src/controllers/eventController.ts(83,31): error TS1005: ')' expected.
+src/controllers/eventController.ts(83,37): error TS1005: ',' expected.
+src/controllers/eventController.ts(84,5): error TS1109: Expression expected.
+src/controllers/eventController.ts(84,6): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(86,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(86,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(86,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(92,33): error TS1005: ')' expected.
+src/controllers/eventController.ts(92,39): error TS1005: ',' expected.
+src/controllers/eventController.ts(93,7): error TS1005: ',' expected.
+src/controllers/eventController.ts(93,10): error TS1005: ',' expected.
+src/controllers/eventController.ts(95,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(95,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(95,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(101,37): error TS1005: ')' expected.
+src/controllers/eventController.ts(101,43): error TS1005: ',' expected.
+src/controllers/eventController.ts(102,7): error TS1005: ',' expected.
+src/controllers/eventController.ts(102,10): error TS1005: ',' expected.
+src/controllers/eventController.ts(104,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(104,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(104,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(110,34): error TS1005: ')' expected.
+src/controllers/eventController.ts(110,40): error TS1005: ',' expected.
+src/controllers/eventController.ts(111,26): error TS1005: ')' expected.
+src/controllers/eventController.ts(111,29): error TS1005: ',' expected.
+src/controllers/eventController.ts(111,32): error TS1005: ',' expected.
+src/controllers/eventController.ts(112,5): error TS1109: Expression expected.
+src/controllers/eventController.ts(112,7): error TS1434: Unexpected keyword or identifier.
+src/controllers/eventController.ts(112,10): error TS1434: Unexpected keyword or identifier.
+src/controllers/eventController.ts(112,13): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(114,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(114,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(114,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(120,39): error TS1005: ')' expected.
+src/controllers/eventController.ts(120,45): error TS1005: ',' expected.
+src/controllers/eventController.ts(121,26): error TS1005: ')' expected.
+src/controllers/eventController.ts(121,29): error TS1005: ',' expected.
+src/controllers/eventController.ts(121,32): error TS1005: ',' expected.
+src/controllers/eventController.ts(122,5): error TS1109: Expression expected.
+src/controllers/eventController.ts(122,7): error TS1434: Unexpected keyword or identifier.
+src/controllers/eventController.ts(122,10): error TS1434: Unexpected keyword or identifier.
+src/controllers/eventController.ts(122,13): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(124,3): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(124,4): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(124,5): error TS1128: Declaration or statement expected.
+src/controllers/eventController.ts(125,1): error TS1128: Declaration or statement expected.
+src/controllers/organizationController.ts(9,103): error TS1005: ')' expected.
+src/controllers/organizationController.ts(9,112): error TS1005: ',' expected.
+src/controllers/organizationController.ts(9,113): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(11,112): error TS1005: ')' expected.
+src/controllers/organizationController.ts(11,131): error TS1005: ',' expected.
+src/controllers/organizationController.ts(11,132): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(12,103): error TS1005: ')' expected.
+src/controllers/organizationController.ts(12,112): error TS1005: ',' expected.
+src/controllers/organizationController.ts(12,113): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(13,101): error TS1005: ')' expected.
+src/controllers/organizationController.ts(13,110): error TS1005: ',' expected.
+src/controllers/organizationController.ts(13,111): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(14,112): error TS1005: ')' expected.
+src/controllers/organizationController.ts(14,121): error TS1005: ',' expected.
+src/controllers/organizationController.ts(14,122): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(15,99): error TS1005: ')' expected.
+src/controllers/organizationController.ts(15,126): error TS1005: ',' expected.
+src/controllers/organizationController.ts(15,127): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(16,99): error TS1005: ')' expected.
+src/controllers/organizationController.ts(16,126): error TS1005: ',' expected.
+src/controllers/organizationController.ts(16,127): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(17,101): error TS1005: ')' expected.
+src/controllers/organizationController.ts(17,128): error TS1005: ',' expected.
+src/controllers/organizationController.ts(17,129): error TS1136: Property assignment expected.
+src/controllers/organizationController.ts(18,99): error TS1005: ')' expected.
+src/controllers/organizationController.ts(18,108): error TS1005: ',' expected.
+src/controllers/organizationController.ts(18,109): error TS1136: Property assignment expected.
+src/controllers/postController.ts(11,97): error TS1005: ')' expected.
+src/controllers/postController.ts(11,103): error TS1005: ',' expected.
+src/controllers/postController.ts(11,105): error TS1005: ',' expected.
+src/controllers/postController.ts(11,107): error TS1005: ',' expected.
+src/controllers/postController.ts(11,108): error TS1136: Property assignment expected.
+src/controllers/postController.ts(12,3): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(12,4): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(12,5): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(14,103): error TS1005: ')' expected.
+src/controllers/postController.ts(14,109): error TS1005: ',' expected.
+src/controllers/postController.ts(14,111): error TS1005: ',' expected.
+src/controllers/postController.ts(14,113): error TS1005: ';' expected.
+src/controllers/postController.ts(15,3): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(15,4): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(15,5): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(16,95): error TS1005: ')' expected.
+src/controllers/postController.ts(16,104): error TS1005: ';' expected.
+src/controllers/postController.ts(16,105): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(18,9): error TS1005: ';' expected.
+src/controllers/postController.ts(18,104): error TS1005: ')' expected.
+src/controllers/postController.ts(18,123): error TS1005: ';' expected.
+src/controllers/postController.ts(18,124): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(19,104): error TS1005: ')' expected.
+src/controllers/postController.ts(19,113): error TS1005: ';' expected.
+src/controllers/postController.ts(19,114): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(20,106): error TS1005: ')' expected.
+src/controllers/postController.ts(20,115): error TS1005: ';' expected.
+src/controllers/postController.ts(20,116): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(21,89): error TS1005: ')' expected.
+src/controllers/postController.ts(21,98): error TS1005: ';' expected.
+src/controllers/postController.ts(21,99): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(22,89): error TS1005: ')' expected.
+src/controllers/postController.ts(22,98): error TS1005: ';' expected.
+src/controllers/postController.ts(22,99): error TS1128: Declaration or statement expected.
+src/controllers/postController.ts(24,1): error TS1109: Expression expected.
+src/controllers/userController.ts(7,95): error TS1005: ')' expected.
+src/controllers/userController.ts(7,104): error TS1005: ',' expected.
+src/controllers/userController.ts(7,105): error TS1136: Property assignment expected.
+src/controllers/userController.ts(8,104): error TS1005: ')' expected.
+src/controllers/userController.ts(8,123): error TS1005: ',' expected.
+src/controllers/userController.ts(8,124): error TS1136: Property assignment expected.
+src/controllers/userController.ts(9,104): error TS1005: ')' expected.
+src/controllers/userController.ts(9,113): error TS1005: ',' expected.
+src/controllers/userController.ts(9,114): error TS1136: Property assignment expected.
+src/controllers/userController.ts(10,99): error TS1005: ')' expected.
+src/controllers/userController.ts(10,126): error TS1005: ',' expected.
+src/controllers/userController.ts(10,127): error TS1136: Property assignment expected.
+src/controllers/userController.ts(11,101): error TS1005: ')' expected.
+src/controllers/userController.ts(11,128): error TS1005: ',' expected.
+src/controllers/userController.ts(11,129): error TS1136: Property assignment expected.
+src/controllers/userController.ts(12,91): error TS1005: ')' expected.
+src/controllers/userController.ts(12,100): error TS1005: ',' expected.
+src/controllers/userController.ts(12,101): error TS1136: Property assignment expected.

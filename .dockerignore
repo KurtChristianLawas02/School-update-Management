@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.log
+.env
+.git
+.gitignore
+.DS_Store
+v2/backend/node_modules
+v2/backend/dist

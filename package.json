@@ -1,0 +1,46 @@
+{
+  "name": "capstone1.1",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "run-all": "npm run dev",
+    "docker": "docker-compose up -d",
+    "gen:types": "openapi-typescript v2/docs/openapi.yaml -o src/lib/api/generated.ts",
+    "dev": "concurrently --names \"frontend,backend\" --prefix-colors \"cyan,magenta\" \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "vite",
+    "dev:backend": "npm --prefix v2/backend run dev",
+    "build": "concurrently \"npm run build:frontend\" \"npm run build:backend\"",
+    "build:frontend": "vite build",
+    "build:backend": "npm --prefix v2/backend run build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "migrate": "npm --prefix v2/backend run migrate:up",
+    "seed": "npm --prefix v2/backend run seed"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "lucide-react": "^0.544.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.3",
+    "tailwindcss": "^4.1.14",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "baseline-browser-mapping": "^2.10.0",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.22",
+    "globals": "^16.4.0",
+    "openapi-typescript": "^7.13.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.7"
+  }
+}

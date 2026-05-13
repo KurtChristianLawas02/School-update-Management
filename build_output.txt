@@ -1,0 +1,111 @@
+
+> capstone1.1@0.0.0 build
+> concurrently "npm run build:frontend" "npm run build:backend"
+
+[0] 
+[0] > capstone1.1@0.0.0 build:frontend
+[0] > vite build
+[0] 
+[1] 
+[1] > capstone1.1@0.0.0 build:backend
+[1] > npm --prefix v2/backend run build
+[1] 
+[1] 
+[1] > build
+[1] > tsc -p tsconfig.json
+[1] 
+[0] [36mvite v7.1.8 [32mbuilding for production...[36m[39m
+[0] transforming...
+[1] src/controllers/eventController.ts(34,47): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(44,57): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(49,57): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(54,58): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(59,46): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(72,7): error TS2322: Type 'string | string[]' is not assignable to type 'string | undefined'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(73,7): error TS2322: Type 'string | string[]' is not assignable to type 'string | undefined'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(82,7): error TS2322: Type 'string | string[]' is not assignable to type 'string | undefined'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/eventController.ts(83,7): error TS2322: Type 'string | string[]' is not assignable to type 'string | undefined'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(9,87): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(11,96): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(12,87): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(13,85): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(14,96): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(15,83): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(16,83): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(17,85): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/organizationController.ts(18,83): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/postController.ts(16,79): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/postController.ts(18,88): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/postController.ts(19,88): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/postController.ts(20,90): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/postController.ts(21,73): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/postController.ts(22,73): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/userController.ts(7,79): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/userController.ts(8,88): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/userController.ts(9,88): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/userController.ts(10,83): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/userController.ts(11,85): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/controllers/userController.ts(12,75): error TS2345: Argument of type 'string | string[]' is not assignable to parameter of type 'string'.
+[1]   Type 'string[]' is not assignable to type 'string'.
+[1] src/db/pool.ts(1,16): error TS7016: Could not find a declaration file for module 'pg'. 'C:/Users/jvyag/OneDrive/Desktop/Capstone1.1/capstone1.1/v2/backend/node_modules/pg/esm/index.mjs' implicitly has an 'any' type.
+[1]   Try `npm i --save-dev @types/pg` if it exists or add a new declaration (.d.ts) file containing `declare module 'pg';`
+[1] src/utils/jwt.ts(8,14): error TS2769: No overload matches this call.
+[1]   Overload 1 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: null, options?: (SignOptions & { algorithm: "none"; }) | undefined): string', gave the following error.
+[1]     Argument of type 'string' is not assignable to parameter of type 'null'.
+[1]   Overload 2 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: Buffer<ArrayBufferLike> | Secret | PrivateKeyInput | JsonWebKeyInput, options?: SignOptions | undefined): string', gave the following error.
+[1]     Type 'string' is not assignable to type 'number | StringValue | undefined'.
+[1]   Overload 3 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: Buffer<ArrayBufferLike> | Secret | PrivateKeyInput | JsonWebKeyInput, callback: SignCallback): void', gave the following error.
+[1]     Object literal may only specify known properties, and 'expiresIn' does not exist in type 'SignCallback'.
+[1] npm run build:backend exited with code 2
+[0] [32m✓[39m 1721 modules transformed.
+[0] rendering chunks...
+[0] computing gzip size...
+[0] [2mdist/[22m[32mindex.html                                [39m[1m[2m    0.72 kB[22m[1m[22m[2m │ gzip:  0.38 kB[22m
+[0] [2mdist/[22m[32massets/ceclogo-BhtRm7_n.jpg               [39m[1m[2m   55.55 kB[22m[1m[22m
+[0] [2mdist/[22m[32massets/cec-D9G-eckv.jpg                   [39m[1m[2m1,626.91 kB[22m[1m[22m
+[0] [2mdist/[22m[35massets/index-H_sZvTB2.css                 [39m[1m[2m   45.43 kB[22m[1m[22m[2m │ gzip:  8.01 kB[22m
+[0] [2mdist/[22m[36massets/menu-BUbI-t_o.js                   [39m[1m[2m    0.36 kB[22m[1m[22m[2m │ gzip:  0.26 kB[22m
+[0] [2mdist/[22m[36massets/eye-fAad9iBC.js                    [39m[1m[2m    0.42 kB[22m[1m[22m[2m │ gzip:  0.30 kB[22m
+[0] [2mdist/[22m[36massets/store-Bwc-3s8Q.js                  [39m[1m[2m    0.65 kB[22m[1m[22m[2m │ gzip:  0.41 kB[22m
+[0] [2mdist/[22m[36massets/user-sSUGKkym.js                   [39m[1m[2m    0.66 kB[22m[1m[22m[2m │ gzip:  0.34 kB[22m
+[0] [2mdist/[22m[36massets/x-BjcEUKL3.js                      [39m[1m[2m    2.49 kB[22m[1m[22m[2m │ gzip:  0.95 kB[22m
+[0] [2mdist/[22m[36massets/vendor-Bzgz95E1.js                 [39m[1m[2m   11.79 kB[22m[1m[22m[2m │ gzip:  4.21 kB[22m
+[0] [2mdist/[22m[36massets/SignInPage-M_HmYnkN.js             [39m[1m[2m   12.54 kB[22m[1m[22m[2m │ gzip:  3.97 kB[22m
+[0] [2mdist/[22m[36massets/CreateEditPostModal-DeeYsfGP.js    [39m[1m[2m   13.65 kB[22m[1m[22m[2m │ gzip:  4.04 kB[22m
+[0] [2mdist/[22m[36massets/HomePage-BfSJLGJT.js               [39m[1m[2m   22.86 kB[22m[1m[22m[2m │ gzip:  6.43 kB[22m
+[0] [2mdist/[22m[36massets/AdminDashboard-DmLUJVyN.js         [39m[1m[2m   25.41 kB[22m[1m[22m[2m │ gzip:  6.83 kB[22m
+[0] [2mdist/[22m[36massets/index-DH1xXVKI.js                  [39m[1m[2m   27.70 kB[22m[1m[22m[2m │ gzip:  7.80 kB[22m
+[0] [2mdist/[22m[36massets/router-CyHa03px.js                 [39m[1m[2m   32.48 kB[22m[1m[22m[2m │ gzip: 12.02 kB[22m
+[0] [2mdist/[22m[36massets/OrganizationDashboard-DYcwBNlS.js  [39m[1m[2m   38.47 kB[22m[1m[22m[2m │ gzip:  8.58 kB[22m
+[0] [2mdist/[22m[36massets/index-bassy35x.js                  [39m[1m[2m  193.79 kB[22m[1m[22m[2m │ gzip: 61.21 kB[22m
+[0] [32m✓ built in 5.42s[39m
+[0] npm run build:frontend exited with code 0
